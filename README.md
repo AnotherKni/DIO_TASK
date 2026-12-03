@@ -2,13 +2,13 @@
 
 Criar um segundo cérebro para ajudar no aprendizado de banco de dados
 
-Fontes (vídeo):
+## Fontes (vídeo):
 
 [https://www.youtube.com/watch?v=Bfm3Ms2cTg0&pp=ygUOQmFuY28gZGUgZGFkb3M%3D](https://www.youtube.com/watch?v=Bfm3Ms2cTg0&pp=ygUOQmFuY28gZGUgZGFkb3M%3D)
 
 [https://www.youtube.com/watch?v=\_7nISfpofec](https://www.youtube.com/watch?v=_7nISfpofec)
 
-[https://www.youtube.com/watch?v=9JNqj8ARj*4&list=PLfaT9CZbt-\_RoxScXHN8PZPZC3hBAzNa*](https://www.youtube.com/watch?v=9JNqj8ARj_4&list=PLfaT9CZbt-_RoxScXHN8PZPZC3hBAzNa_)
+[https://www.youtube.com/watch?v=9JNqj8ARj_4&list=PLfaT9CZbt-\_RoxScXHN8PZPZC3hBAzNa](https://www.youtube.com/watch?v=9JNqj8ARj_4&list=PLfaT9CZbt-_RoxScXHN8PZPZC3hBAzNa_)\_
 
 [https://www.youtube.com/watch?v=6Iu45VZGQDk&list=PLBlnK6fEyqRi_CUQ-FXxgzKQ1dwr_ZJWZ](https://www.youtube.com/watch?v=6Iu45VZGQDk&list=PLBlnK6fEyqRi_CUQ-FXxgzKQ1dwr_ZJWZ)
 
@@ -16,7 +16,7 @@ Fontes (vídeo):
 
 [https://www.youtube.com/watch?v=26ls5lNiijk](https://www.youtube.com/watch?v=26ls5lNiijk)
 
-Fontes (texto):
+## Fontes (texto):
 
 [https://professor.ufop.br/sites/default/files/george/files/2020-2_apostila_cdd003.pdf](https://professor.ufop.br/sites/default/files/george/files/2020-2_apostila_cdd003.pdf) (É um material acadêmico publicado de um programa de pós-graduação da Universidade Federal de Ouro Preto (UFOP))
 
@@ -26,7 +26,7 @@ Fontes (texto):
 
 [https://www.postgresql.org/docs/](https://www.postgresql.org/docs/) (É a documentação mantida pelo próprio projeto PostgreSQL)
 
-[https://baserow.io/blog/types-of-databases-explained](https://baserow.io/blog/types-of-databases-explained) ( É um artigo publicado pela equipe de uma empresa especializada em ferramentas de gerenciamento de dados É um artigo publicado pela equipe de uma empresa especializada em ferramentas de gerenciamento de dados)
+[https://baserow.io/blog/types-of-databases-explained](https://baserow.io/blog/types-of-databases-explained) ( É um artigo publicado pela equipe de uma empresa especializada em ferramentas de gerenciamento de dados)
 
 ## **Histórico de Perguntas, Respostas e Rastreabilidade de Fontes**
 
@@ -90,6 +90,6 @@ Abaixo estão registradas as consultas realizadas ao Segundo Cérebro, acompanha
 
 ---
 
-## **5. Link do Notebook Compartilhado**
+## **Link do Notebook Compartilhado**
 
 🔗 [https://notebook.google.com/notebook/84988597-ee37-4e1f-9718-bc8a7b2c9c34](https://notebook.google.com/notebook/84988597-ee37-4e1f-9718-bc8a7b2c9c34)
